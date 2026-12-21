@@ -66,6 +66,8 @@ Rather than hardcoding static arrays inside UI components, this application impl
 
 ## Run Locally
 
+> **Demo note:** the deployed demo keeps its session in browser storage because it runs on the in-browser mock backend with no server behind it. With a real API (`VITE_DATA_MODE=api`) the session would be issued and validated server-side.
+
 ```bash
 npm install
 npm run dev      # Starts development server at http://localhost:5173
