@@ -45,7 +45,7 @@ const dualLayerAdapter: AxiosAdapter = async (config) => {
 
 export const apiClient = axios.create({
   baseURL: appEnv.apiBaseUrl,
-  timeout: 1200,
+  timeout: 12000,
   headers: {
     'Content-Type': 'application/json',
     'X-Requested-With': 'XMLHttpRequest'
