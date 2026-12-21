@@ -4,12 +4,20 @@
 [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![TanStack Query](https://img.shields.io/badge/TanStack_Query_v5-FF4154?style=flat-square&logo=react-query&logoColor=white)](https://tanstack.com/query)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS_v4-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
-[![Vercel](https://img.shields.io/badge/Live_Demo-Vercel-000000?style=flat-square&logo=vercel&logoColor=white)](https://clinic-website-brown-pi.vercel.app/)
+[![Vercel](https://img.shields.io/badge/Live_Demo-Vercel-000000?style=flat-square&logo=vercel&logoColor=white)](https://clinic-patient-website.vercel.app/)
 
 The patient-facing doctor discovery, smart queue ticketing, and digital e-prescription portal for **Medora Clinics**, engineered to synchronize with the companion [Staff Operations Dashboard (Angular 21)](https://github.com/zyadmoataz/Clinic-Dashboard).
 
 **Live Demo:** [https://clinic-patient-website.vercel.app](https://clinic-patient-website.vercel.app)  
 **Companion Staff Dashboard:** [https://clinic-doctor-dashboard.vercel.app](https://clinic-doctor-dashboard.vercel.app)
+
+### In 60 seconds
+
+- **What it is:** the patient side of a clinic system: find a doctor, book a slot, get a queue ticket and a printable e-prescription.
+- **Problem it solves:** a patient can book without an account and finish after signing in without losing the slot they picked, and the same ticket data is visible to staff in the companion dashboard.
+- **Worth seeing:** `src/api/apiClient.ts` (one Axios/TanStack Query pipeline that switches between a real REST API and a stateful in-browser mock), `src/features/booking` (draft preserved through login, open-redirect checks), `src/api/mock` (localStorage mock backend so the deployed demo works with no server).
+- **Run it:** `npm install && npm run dev`, tests with `npm test`.
+- **Live:** https://clinic-patient-website.vercel.app
 
 ---
 
