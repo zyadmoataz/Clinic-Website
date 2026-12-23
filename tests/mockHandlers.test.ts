@@ -57,14 +57,26 @@ describe('Patient Website In-Browser Mock Adapter', () => {
       }
     ) as { token: string };
 
-    const targetDate = addDaysIso(2);
-    const slotRes = dispatchMockRequest(
-      'GET',
-      '/doctors/doc-1/slots',
-      { date: targetDate, serviceId: 1 },
-      {}
-    ) as { slots: string[] };
-    const chosen = slotRes.slots[0];
+    // The clinic does not work every weekday, so walk forward to the first day
+    // that actually has a free slot instead of assuming tomorrow or the day
+    // after is bookable. Without this the test only passed mid-week.
+    let targetDate = '';
+    let chosen = '';
+    for (let offset = 1; offset <= 14; offset += 1) {
+      const candidate = addDaysIso(offset);
+      const res = dispatchMockRequest(
+        'GET',
+        '/doctors/doc-1/slots',
+        { date: candidate, serviceId: 1 },
+        {}
+      ) as { slots: string[] };
+      if (res.slots.length > 0) {
+        targetDate = candidate;
+        chosen = res.slots[0];
+        break;
+      }
+    }
+    assert.ok(targetDate && chosen, 'expected at least one open slot in the next two weeks');
 
     const created = dispatchMockRequest(
       'POST',
