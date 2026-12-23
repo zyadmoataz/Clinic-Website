@@ -53,7 +53,6 @@ export function MetricsStripSection() {
           <MetricCounter
             key={m.label}
             target={m.target}
-            decimals={m.decimals}
             suffix={m.suffix}
             label={m.label}
             active={isVisible}
