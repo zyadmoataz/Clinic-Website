@@ -53,14 +53,14 @@
       "view_all": "View all specialists"
     },
     "metrics": {
-      "patients": "10K+",
-      "patients-text": "happy clients",
-      "specialists": "50+",
-      "specialists-text": "specialists",
-      "experience": "15+",
-      "experience-text": "years of experience",
-      "rating": "4.9",
-      "rating-text": "average rating"
+      "patients": "6",
+      "patients-text": "specialists in the demo seed",
+      "specialists": "2",
+      "specialists-text": "languages supported",
+      "experience": "45",
+      "experience-text": "longest consultation slot",
+      "rating": "0",
+      "rating-text": "real patients - every record is demo data"
     },
     "services": {
       "services-title": "Our Services",
@@ -109,14 +109,14 @@
       "a4": "As soon as your physician completes the consultation, your diagnosis and medication table appear automatically inside My Prescriptions with A4 print support."
     },
     "testimonial": {
-      "testimonial-title": "Patient Stories",
-      "testimonial-subtitle": "Hear from those who have experienced our compassionate care",
-      "testimonial-card1-title": "Mariam Adel",
-      "testimonial-card1-text": "Booked Dr. Sarah's cardiology checkup without calling twice—my QR pass got me checked in at Suite 201 in under 5 minutes.",
-      "testimonial-card2-title": "Karim Youssef",
-      "testimonial-card2-text": "Seeing exact open slots and upfront pricing before signing in saved so much hassle. My digital prescription appeared immediately after the consult.",
-      "testimonial-card3-title": "Nadia Soliman",
-      "testimonial-card3-text": "Had an online neurology consult right on time from home, with clear dosage instructions and calendar sync included."
+      "testimonial-title": "Try the demo flows",
+      "testimonial-subtitle": "The clinic has no patients of its own, so these are the three journeys the demo seed lets you run yourself.",
+      "testimonial-card1-title": "Book without an account",
+      "testimonial-card1-text": "Pick a specialist, see live slots and consultation fees, then confirm a booking and get a ticket code.",
+      "testimonial-card2-title": "Check in at reception",
+      "testimonial-card2-text": "The ticket code and QR pass open the reception view, which moves the patient into the queue.",
+      "testimonial-card3-title": "See the physician side",
+      "testimonial-card3-text": "The doctor view shows the day's queue, consultation notes and the digital prescription the patient receives."
     },
     "cta": {
       "badge": "Instant Ticket Reservation",
@@ -389,8 +389,8 @@
     "quickLinks": "Quick Links",
     "patientPortal": "Patient Portal",
     "contactUs": "Contact Us",
-    "address1": "123 Health Avenue, Medical District",
-    "address2": "New York, NY 10001",
+    "address1": "Demo clinic · Alexandria, Egypt",
+    "address2": "Portfolio project, not a real practice",
     "privacyPolicy": "Privacy Policy",
     "termsOfService": "Terms of Service",
     "aboutUs": "About Us",

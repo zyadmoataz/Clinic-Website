@@ -34,11 +34,13 @@ export function MetricsStripSection() {
   const { t } = useTranslation();
   const { ref, isVisible } = useScrollReveal<HTMLElement>(0.2);
 
+  // These used to animate towards invented reach figures (18,500 patients, a 4.9
+  // rating). They now count the things the demo actually contains.
   const metrics = [
-    { target: 18500, suffix: '+', label: t('home.metrics.patients-text') },
-    { target: 24, suffix: '+', label: t('home.metrics.specialists-text') },
-    { target: 15, suffix: '+', label: t('home.metrics.experience-text') },
-    { target: 4.9, decimals: 1, suffix: '★', label: t('home.metrics.rating-text') }
+    { target: 6, suffix: '', label: t('home.metrics.patients-text') },
+    { target: 2, suffix: '', label: t('home.metrics.specialists-text') },
+    { target: 45, suffix: ' min', label: t('home.metrics.experience-text') },
+    { target: 0, suffix: '', label: t('home.metrics.rating-text') }
   ];
 
   return (
